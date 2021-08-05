@@ -46,6 +46,12 @@ Requires a keyboard and Russian layout installed to play.
 
 ### Art
 
+The game will be styled using Pixel Art
+
+* [ ] Cyrillic capable font set
+* [ ] Virtual Russian keyboard
+* [ ] Concept art
+
 ### Sound
 
 ### Animation
