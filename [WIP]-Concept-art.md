@@ -8,4 +8,4 @@ All images listed here are authored by [@nawarian](https://twitter.com/nawarian)
 
 ### Buttons and keyboard initial concept
 
-![Buttons and keyboard](https://raw.githubusercontent.com/Terrario/clova/main/buttons.gif)
+![Buttons and keyboard](https://github.com/Terrario/clova/blob/main/docs/buttons.gif?raw=true)
