@@ -12,4 +12,6 @@ All images listed here are authored by [@nawarian](https://twitter.com/nawarian)
 
 ## Screenshots
 
+### Virtual keyboard
+
 ![Screenshot presenting the virtual keyboard concept](https://github.com/Terrario/clova/blob/main/docs/virtual-keyboard.png?raw=true)
