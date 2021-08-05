@@ -20,6 +20,12 @@ Clova
 
 A casual typing game to support Russian language learners.
 
+### Target platforms
+
+Windows, Linux and Mac.
+
+Requires a keyboard and Russian layout installed to play.
+
 ## Gameplay
 
 ### Core game mechanic #1
