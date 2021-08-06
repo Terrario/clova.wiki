@@ -28,11 +28,19 @@ Requires a keyboard and Russian layout installed to play.
 
 ## Gameplay
 
-### Core game mechanic #1
-...
+### Type to remember
 
-### Core game mechanic #2
-...
+The player is presented with random letters/words to type.
+
+A positive feedback is given every time the player types something correctly.
+
+There's no such thing "losing the word". If the player mistypes a character, it will be ignored until it types the correct next character.
+
+### [WIP] Typing streak
+
+Similar to Guitar Hero, the player accumulates points for not mistyping.
+
+TBD: what will this typing streak give? What's the benefit of not mistyping? Is avoiding mistyping really the point of the game?
 
 ## Game Elements
 
