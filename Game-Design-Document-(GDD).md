@@ -36,6 +36,14 @@ A positive feedback is given every time the player types something correctly.
 
 There's no such thing "losing the word". If the player mistypes a character, it will be ignored until it types the correct next character.
 
+### [WIP] Dynamic scenario
+
+The player is constantly presented with audiovisual feedback that resembles that word/sentence.
+
+When the same word/sentence theme is presented, scenario will match something seen previously.
+
+For example, when talking about `tea`, `pirok` or `table games` the scenario might adapt by playing a rainy sound, or showing a snowy mood.
+
 ### [WIP] Typing streak
 
 Similar to Guitar Hero, the player accumulates points for not mistyping.
