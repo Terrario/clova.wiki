@@ -44,11 +44,29 @@ When the same word/sentence theme is presented, scenario will match something se
 
 For example, when talking about `tea`, `pirok` or `table games` the scenario might adapt by playing a rainy sound, or showing a snowy mood.
 
-### [WIP] Typing streak
+### Earn alphabet characters
 
-Similar to Guitar Hero, the player accumulates points for not mistyping.
+Each alphabet character can be earned as you play. The more you hit (correctly) a given character, more points you accumulate. When a certain amount of points is achieved for a given character, you then earn it.
 
-TBD: what will this typing streak give? What's the benefit of not mistyping? Is avoiding mistyping really the point of the game?
+**Reward:** One owned alphabet character has different UI styles. It can change its colors, animations or even sprites.
+
+**Progress feedback:** When typing (correctly) a character, a progress bar may overlay its sprite.
+
+**Challenge:** Some characters such as `ъ` or `ё` are not so common, completing them will require more playing time or adopting strategies to earn point multipliers when they appear.
+
+### Typing streak
+
+Similar to Guitar Hero or fighting games, the player accumulates points for not mistyping. A progress bar can be seen as you go.
+
+When you reach a certain amount of points a power up becomes available: on hit `ENTER` you enter a temporary special mode for that grants you a points multiplier per correct key. Mistyping cancels the effect.
+
+The bar can be divided into 3 parts. Mistyping erases only the last partial bar. Bars earned can't be erased by mistyping.
+
+**Reward:** special mode makes it easier to earn difficult alphabet characters (such as `ъ` and `ё`). Audiovisual feedback.
+
+**Progress feedback:** a bar shows the current progress of the player.
+
+**Challenge:** Avoid mistyping and, yet, keep a decent typing cadence.
 
 ## Game Elements
 
